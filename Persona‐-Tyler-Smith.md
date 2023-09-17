@@ -3,7 +3,7 @@
 **Tyler Smith**
 * Age- 30
 * Income- $150,000
-* Education- doctoral degree (PhD)
+* Education- Doctoral degree (PhD)
 * Profession title- Primary Care Physician 
 * Other details regarding the app- Tyler has been a fan of rpg based games since he was a teen. He's a fan of the genre. Tyler not only loves rpg games he loves the stories and interactions with imaginary worlds. 
 * Story- Tyler is a Physician. He has a packed schedule throughout the day, which means that he gets very tired. However when he comes home he wants something that will make his day better. He's single and doesn't have any kids. He gets super bored especially when he's alone. Tyler plays video games when he's bored. He plays Fallout, Darkest Dungeon, and a lot of other rpg games.
