@@ -3,7 +3,7 @@
 Name: Jayden Shepherd
 
 Demographic information:
-* Age: 27
+* Age: 24
 * Income: $60,000
 * Education: Bachelor's degree
 * Professional title: Executive Assistant
