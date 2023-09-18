@@ -4,3 +4,4 @@
 2. lyncork@sc.edu- Lyn Cork
 3. cpm12@email.sc.edu- Chris Moore
 4. meet@email.sc.edu- Meet Patel
+5. hollisol@email.sc.edu- Hollis Langford
