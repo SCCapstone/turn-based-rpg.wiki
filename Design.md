@@ -62,3 +62,5 @@ By clicking items in the menu the player can add items to whatever character the
 Clicking equipment will bring up the current equipment for each character and shows how the equipment effects the stats of the character. Right clicking the current piece of equipment will bring up a menu to change equipment.
 
 Selecting party will allow the player to change members of the party as well as see how many character they currently have recruited. Status will view all the status effects on each member of the party. Lastly options is where the player to go to adjust in-game (brightness and controls) settings and set the game to run how they prefer.
+
+## Shop
