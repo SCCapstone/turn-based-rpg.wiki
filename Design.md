@@ -64,3 +64,10 @@ Clicking equipment will bring up the current equipment for each character and sh
 Selecting party will allow the player to change members of the party as well as see how many character they currently have recruited. Status will view all the status effects on each member of the party. Lastly options is where the player to go to adjust in-game (brightness and controls) settings and set the game to run how they prefer.
 
 ## Shop
+![bad shop](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/a45365e9-032c-46bb-8981-3e645ce12dc1)
+
+This is a basic shop in the game.
+
+First the player will be greeted by a shopkeeper with a short dialog then will be able to buy from them.
+
+The top left shows how much money the player has and will decrease each time an item or equipment is bought. The items appear on the shelves and will be displayed in the order of the icon of the item followed by the name and price of the item. Once an item is bought it will disappear from the shop.
