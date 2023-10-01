@@ -25,3 +25,27 @@ The top left building, a magic shop, will sell magic related items and spells. T
 The bottom right building, a church, will allow the party to revive downed (character that has reached 0 health points and cannot fight as a result) characters, bringing them back to full health.
 
 The building directly adjacent to the church, a house, will allow for the player to interact with generic townspeople and gain some lore, tips, or on rare occasions - an item.
+
+## Battle Screen
+![battle_draft](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/862dd0b0-5f8c-4a8d-b7c5-e5dd139f7cb1)
+
+Upon encountering enemies in a node, the player’s party will be taken to a battle screen like this.
+
+On the left are sprites representing each member of the player’s party, ranging in number from one (only the player) to four (three NPC allies). On the right side are the sprites representing each member of the enemy party.
+
+A floating arrow points towards the character who is currently deciding their move, which is determined by the battle’s turn order. When a member of the player’s party is selected, an arrow is also displayed to the left of their name in the situation outliner, which displays each party member’s hit points and mana points.
+
+To the right of the situation outliner lies the move selector, in which the player can select party members’ moves, from physical attacks to defensive prayers.
+
+To the right of the move selector sits four quick item slots, in which consumable items such as potions or foods can be stored and utilized mid-battle.
+
+## Inventory
+![inventory_draft](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/0e2d5fbf-4e9a-4ad2-89ea-e76841326684)
+
+In the second tab in the overview menu sits the party inventory. 
+
+Here lies every item that the party owns, minus ones currently held or worn by a party member. It is essentially bulk storage for storing crafting resources, consumables, unused weapons/armor, or any items the party intends to sell for gold.
+
+By selecting any of the five sub-tabs (All, Weapons, Apparel, Consumables, Materials), inventory items can be displayed by their category, making it easier to search for a particular item.
+
+Upon right-clicking an equippable item such as a sword or helmet, a tool-tip will be displayed with options for having a party member equip it, i.e., “Equip Steel Spear on Ally #2”.
