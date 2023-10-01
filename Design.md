@@ -49,3 +49,16 @@ Here lies every item that the party owns, minus ones currently held or worn by a
 By selecting any of the five sub-tabs (All, Weapons, Apparel, Consumables, Materials), inventory items can be displayed by their category, making it easier to search for a particular item.
 
 Upon right-clicking an equippable item such as a sword or helmet, a tool-tip will be displayed with options for having a party member equip it, i.e., “Equip Steel Spear on Ally #2”.
+
+## Party Screen
+![party screen](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/a044d303-a421-4d40-aebd-e39ab3121261)
+
+The first tab in the overview menu is the party screen.
+
+This screen is where the player can view each of the characters health and magic power. Next to each character there is a character picture and on the other side there is the amount of money the party currently has as well as the menu to navigate the screen.
+
+By clicking items in the menu the player can add items to whatever character they select and then those items can be used in the middle of battle. Selecting skills and then choosing a character will bring up every skill that the character knows and a brief description of what each of them do.
+
+Clicking equipment will bring up the current equipment for each character and shows how the equipment effects the stats of the character. Right clicking the current piece of equipment will bring up a menu to change equipment.
+
+Selecting party will allow the player to change members of the party as well as see how many character they currently have recruited. Status will view all the status effects on each member of the party. Lastly options is where the player to go to adjust in-game (brightness and controls) settings and set the game to run how they prefer.
