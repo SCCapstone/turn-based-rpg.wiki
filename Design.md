@@ -75,18 +75,18 @@ The top left shows how much money the player has and will decrease each time an 
 ## Pause Screen
 <img width="1024" alt="Pause Screen" src="https://github.com/SCCapstone/turn-based-rpg/assets/70076472/078b0bd9-0f99-43f6-88a6-d2ea6ed494e4">
 
-The resume button on the pause screen allows user to get back to the game.
+The Resume button on the pause screen allows user to get back to the game.
 
 The Save and Exit button allows users to save their progress that they have made in the game if they want to stop playing the game and exit out of it.
 
-The exit without saving doesn't save any progress made while playing the game that way if a user is playing for fun and doesn't want to save their progress made they have a chance to exit the game without saving.
+The Exit without Saving doesn't save any progress made while playing the game that way if a user is playing for fun and doesn't want to save their progress made they have a chance to exit the game without saving.
 
 ## Start Screen
 <img width="1024" alt="Start Screen" src="https://github.com/SCCapstone/turn-based-rpg/assets/70076472/8a1f0b25-3ff0-46a8-9fdd-3d88b99e1126">
 
 The "PLACEHOLDER" is there because that's going to be our tittle for our game.
 
-The continue button allows you to start the game where your progress was last saved.
+The Continue button allows you to start the game where your progress was last saved.
 
 The New Game button allows the user to start the game from the very beginning.
 
