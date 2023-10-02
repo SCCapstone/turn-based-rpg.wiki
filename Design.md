@@ -84,7 +84,7 @@ The Exit without Saving doesn't save any progress made while playing the game th
 ## Start Screen
 <img width="1024" alt="Start Screen" src="https://github.com/SCCapstone/turn-based-rpg/assets/70076472/8a1f0b25-3ff0-46a8-9fdd-3d88b99e1126">
 
-The "PLACEHOLDER" is there because that's going to be our tittle for our game.
+The "PLACEHOLDER" is there because that's going to be our title for our game.
 
 The Continue button allows you to start the game where your progress was last saved.
 
@@ -93,4 +93,17 @@ The New Game button allows the user to start the game from the very beginning.
 The Load Game button allows the user to look over all the saved progresses made by the user in the past. It allows the user to choose one saved progress from many others to play from.
 
 The Exit button on the start screen kicks the user out from the game without any gameplay and progression.
+
+## Stat Screen
+![stats_draft](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/2fa1eb56-399f-4d64-a281-d8b0132b4cf2)
+
+This is the stat screen for our game.
+
+This screen is multi-purpose, showing both the selected character's stats and attributes while also letting the player level stats of their choosing.
+
+The left hand "Levels" section will contain a selection of levelable attributes for the player to manipulate such as strength, dexterity, faith, or endurance. The right hand "Attributes" section will reflect the character's current stats and the potential boost granted by allocated levels.
+
+The rectangles to the right will show the currently available party members with a gold arrow being the player's cursor on which party member they would like to select. The border around the party member's rectangle will change from blue to brown to show it is the one currently on display.
+
+At the top of the screen are the standard menu options for the player to select.
 
