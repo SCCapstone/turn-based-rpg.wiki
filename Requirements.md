@@ -279,7 +279,7 @@ A small red potion that heals a decent amount of HP. Tastes like rotten fruit.
 A small blue potion that restores a decent amount of Mana. Tastes acrid.
 * **8.3 - Antidote:**
 ![spr_antidote](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/29d4e4a1-95a2-4020-884f-9f8bd9adc7e9)
-A small green vial that heals poisoning. Tastes like sewer water.
+A small white vial that heals poisoning. Tastes like sewer water.
 * **8.4 - Ointment:**
 ![spr_ointment](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/e25b0b47-858f-41ed-913c-6a8217dda748)
 A small vial of beige ointment that heals burns. Leaves the skin feeling greasy for a while.
