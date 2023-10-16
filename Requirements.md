@@ -274,10 +274,8 @@ The player will be able to pit their party against hostile NPCs in combat, using
 The player will be able to cast prayers on characters of either party, which cause negative or positive status effects based on the prayer chosen.
 
 ### Required
-* **9.1 - H
+* **9.1 - Heal**
 ![Heart](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/9fae7a12-b65b-425c-835f-e91c73ad16d8)
-eal**
-
 A basic healing prayer. Used to target an ally or yourself to regain a set amount of health.
 
 ### Desired
