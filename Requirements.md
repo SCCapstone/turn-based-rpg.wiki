@@ -10,8 +10,7 @@ A node based map so the player can navigate the overworld. Major locations are m
 
 * **1.2  - Battle Screen**:
 The standard battle screen. Enemies, player units, and backgrounds can change but the layout remains the same. 
-Overworld levels
-Described in further depth in the Levels section. Overworld levels are areas where the player character explores a node and isn’t involved in battle. Upon navigating to an available node on the map, the player will “enter” it. This is the overworld. The player is able to walk in the four cardinal directions, interact with objects and NPC’s, enter buildings, and engage an enemy which sends them to the battle screen. When a scene transitions but doesn’t go back to the map, this is a part of the same overworld level (i.e. entering an inn in a town.).
+![battle_draft](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/a20a8587-c284-4434-98eb-c2f95f83e617)
 * **1.3 - Overworld levels:**
 Described in further depth in the Levels section. Overworld levels are areas where the player character explores a node and isn’t involved in battle. Upon navigating to an available node on the map, the player will “enter” it. This is the overworld. The player is able to walk in the four cardinal directions, interact with objects and NPC’s, enter buildings, and engage an enemy which sends them to the battle screen. When a scene transitions but doesn’t go back to the map, this is a part of the same overworld level (i.e. entering an inn in a town.)
 * **1.4 - Start Screen:**
@@ -21,6 +20,8 @@ A simple screen that pauses everything wherever it may be, stopping any and all 
 * **1.6 - Stats Screen:**
 A menu screen where the player can see the stats of the player character and party members. Stats can be leveled up on this screen using stat points granted by gaining XP in the world. Attributes for each character are also shown such as the player’s real HP, mana, defense, and attack power. The player can spec points into stats and see how their current attributes will change with each point before committing to the allotment.
 * **1.7 - Inventory Screen:**
+![inventory_draft](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/0e9c8758-76e6-431d-b94c-0c17eb442373)
+A screen where the party’s collective inventory can be viewed. Items can be shown in one large collection or broken down into categories such as potions, weapons, and consumables for easier viewing.
 
 # GAME WORLD
 The player will be able to enter a variety of instanced game levels from the world map, where game objects can be interacted with, battles can be started with hostile NPCs, and non-hostile NPCs can be interacted with.
