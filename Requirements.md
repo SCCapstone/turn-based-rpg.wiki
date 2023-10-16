@@ -5,6 +5,9 @@ The player will be able to navigate through an assortment of screens that will m
 ### Required
 * **1.1 - Map Screen**:
 A node based map so the player can navigate the overworld. Major locations are marked with a node that the player can “enter” and explore more thoroughly. Nodes are not accessible until the player has cleared the prior node and reached the prior node’s respective exit for the next path.
+
+![mapjpg](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/b0161a73-3d20-4366-a1f9-acbdce0b953b)
+
 * **1.2  - Battle Screen**:
 The standard battle screen. Enemies, player units, and backgrounds can change but the layout remains the same. 
 Overworld levels
