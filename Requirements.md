@@ -25,13 +25,32 @@ The player will be able to enter a variety of instanced game levels from the wor
 ## 2. Levels
 ### Required
 * **2.1 - Starting Town:**
+![Starttown](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/d8892812-978f-485b-9996-069c7691a1b4)
+
 The first level the player sees. This is the home village of the player character. This level serves as the tutorial for many of the game’s concepts such as combat, inventory, and party management as well as an introduction to the game’s story and world. Likely to meet a tragic fate following the tutorial, razed by the main villain’s forces.
 * **2.2 - Field:**
+![Field](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/01fe17ec-5481-4dc0-b30a-977ba0fc9342)
+
 An open area in the map filled with grass and basic enemies for the player to practice fighting against and farm for XP in the early game. Sparse trees populate the area. The first larger, free roaming area the player will encounter and a common sight throughout the entirety of the game.
 
 ### Desired
 
-*? (Hollis still getting these in)
+* **2.4 - Forest:**
+![Forest](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/007f2d0f-3042-42a3-9f8d-8e4d171ec068)
+
+A forest of tall, old trees. Sunlight breaks through the canopy and animals can be heard all around. A lively place whose many trees can also hide a rogue bandit or angry wolf.
+
+* **2.5 - Additional Town:**
+![othertown](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/2f4aa616-e480-441c-a818-6513f4b54b90)
+The next town over. In this town there will be shops for purchasing equipment such as armor, weapons. This is where the player can loot up or sell whatever they find on their travels.
+
+* **2.6 - Big City:**
+![Bigcity](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/7b48b5a3-6d11-4666-a5ae-cac6a20af8ad)
+A large, bustling city with fortified walls surrounding it. At its center lies a large castle. This city serves as a hub for travel and trade in the region and many unique people and items can be found here.
+
+* **2.7 - Castle:**
+![castle](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/ad231676-5faf-433f-b201-9502a7cecabc)
+A large castle in the middle of a fortified city. Home to local ruling nobility. There have been reports of dark figures entering and exiting the castle discreetly at night. 
 
 ### Aspirational
 
@@ -255,19 +274,32 @@ The player will be able to pit their party against hostile NPCs in combat, using
 The player will be able to cast prayers on characters of either party, which cause negative or positive status effects based on the prayer chosen.
 
 ### Required
-* **9.1 - Heal**
+* **9.1 - H
+![Heart](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/9fae7a12-b65b-425c-835f-e91c73ad16d8)
+eal**
+
 A basic healing prayer. Used to target an ally or yourself to regain a set amount of health.
 
 ### Desired
 * **9.2 - Attack Up:**
+![attackup](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/6653862f-a034-4f32-9b27-c9bda6508ab3)
+
 Envelope yourself or an ally with invigorating power. Causes target to deal more damage
 * **9.3 - Defense Up:**
+![defenseup](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/5fe5ddc7-db34-4288-a15b-f6d51288da99)
+
 Envelope yourself or an ally with a defensive aura. Decreases damage taken for the target.
 * **9.4 - Freeze:**
+![freeze](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/ef53b306-b973-4ee1-9338-b0eec7999fc8)
+
 A prayer that freezes the target in place for multiple turns leaving them unable to act.
 * **9.5 - Burn:**
+![fire](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/743f86a6-8081-49f9-8522-4b455b50800b)
+
 A prayer that burns the target, causing them to take damage after each turn.
 * **9.6 - Poison Fog:**
+![poisonfog](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/8bfc1e35-ca15-4cf0-baff-cb1b1883b3ff)
+
 A prayer that creates a poison cloud around the opponent, poisoning them and causing steadily increasing damage after every turn.
 
 ## 10. Spells
@@ -275,22 +307,36 @@ The player will be able to cast magical spells which deal damage to enemy charac
 
 ### Required
 * **10.1 - Fireball:**
+![fireball](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/c80a61fe-2e09-44ab-97bd-f7231b2380ef)
+
 Fire. Conjure up a flame and hurl it at your enemy. Deals fire damage and chance to inflict the burn status effect.
 
 ### Desired
 * **10.2 - Zap:**
+![shock](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/f0bdc04d-80a6-4611-acf8-34c4d6021adf)
+
 Lightning. Summon electricity to shock your enemy. Deals lightning damage and chance to inflict the stun status effect.
 * **10.3 - Ice Spike:**
+![icespike](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/5c12f86e-7e47-4263-88f4-3ac4bdf802a7)
+
 Ice. Form a large icicle in the air and launch it towards your enemy. Deals ice damage and a chance to inflict the frozen status effect.
 
 ### Aspirational
 * **10.4 - Sludge Toss:**
+![sludge](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/a3feae14-63cb-406d-b15a-a1decba47df4)
+
 Poison. Command a ball of toxic essence and send it flying at your enemy. Deals poison damage and a chance to inflict the poison status effect.
 * **10.5 - Magic Missile:**
+![magicmissile](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/9d29842a-ef30-450f-a338-98e0f8d251b0)
+
 Magic. Use your magic power itself and fire it at an enemy. Deals piercing damage.
 * **10.6 - Conjure Knife:**
+![knife](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/5f0633c2-7c52-4501-940f-e6bc5b85de95)
+
 Slash. Command a knife magical in nature and watch it fly toward your enemy. Deals slash damage.
 * **10.7 - Stone Throw:**
+![stone](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/939a2bdf-d937-4213-bfc3-a59b4dbd2f59)
+
 Blunt. Pick up a rock and throw it at your enemy. Deals blunt damage.
 
 
