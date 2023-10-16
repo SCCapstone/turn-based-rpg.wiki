@@ -174,26 +174,37 @@ Players will be able to manage a party of up to four characters (including the p
 The player will be able to modify the stats of the player character and other NPCs in the player's party upon a character levelling up, which occurs through the accruement of XP gained in combat.
 ### Required
 * **5.1 - Health:**
+![spr_health](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/7617a15e-24f5-4ca6-a578-318e163a5243)
+
 How much damage a character can take before they are defeated. Displayed during battle and recoverable by healing potion, the heal prayer, and inns.
 * **5.2 - Agility:**
+![spr_agility](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/e95e9515-f2c5-4476-83d9-a423f45f7b6c)
 A character’s ability to dodge, or move out of the way of an attack while it’s coming.
 * **5.3 - Strength:**
+![spr_strength](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/f46e4174-9c70-4ea2-a570-90f1ae714bf2)
 A character’s raw strength. Dictates the ability to wield more brutal weapons and land strikes with more force.
 * **5.4 - Endurance:**
+![spr_endurance](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/a4af4f1e-57b9-447f-ad11-1e150a64e562)
 The weight a person can carry. Dictates the combined weight of the armor and weapons a character can carry.
 * **5.5 - Carrying Capacity:**
+![spr_carry](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/48fff286-291b-4ddf-b861-5079978a9980)
 The amount a character can carry on their person. Dictates how much the character can carry in terms of consumables like potions and weapons in battle.
 * **5.6 - Speed:**
+![spr_speed](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/36c6594f-9e11-420f-9701-bfb2d61499ab)
 The swiftness of a character. Dictates turn order in battle. Those with higher speed go before those with slower speed.
 
 ### Desired
 * **5.7 - Mana:**
+![spr_mana](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/bae4b310-b858-4ab5-921d-26787686b713)
 A character’s innate magical aptitude. Dictates how much Mana the character will have in battle and thus how many times they can use spells. Shown in battle beneath the character’s HP and recoverable using mana potions and priests’ blessings.
 * **5.8 - Intelligence:**
+![spr_intelligence](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/59e9892f-b8d6-480c-8ab6-a57350c08641)
 A character’s mental prowess. Dictates the ability to understand and wield the arcane and magical effectively.
 * **5.9 - Faith:**
+![spr_faith](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/b4fbfeec-6be4-45eb-ab2f-3c9bd5f96f08)
 A character’s faith in the divine. Dictates the strength of a character’s prayers and holy abilities.
 * **5.10 - Dexterity:**
+![spr_dexterity](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/34741a76-bb17-4dd0-b53b-4b096c7b04ec)
 A character’s agility and skill. Dictates the ability to handle more precise, lethal weapons with skill and ease.
 
 
@@ -201,39 +212,53 @@ A character’s agility and skill. Dictates the ability to handle more precise, 
 The player will be able to equip a variety of weapons in the player character's inventory, as well as in their party characters', which will have different strengths and weaknesses in battle.
 ### Required
 * **6.1 - Scythe**
+![scythe](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/50aaf5a4-6c09-4430-a1b3-391b5c93f00e)
 Slashing. The player’s starting weapon. A scythe handed down in a family for farming. Has seen better days but its wear is testament to its build.
 ### Desired
 * **6.2 - Sword:**
+![sword](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/a032b32d-19a4-4e0b-b845-42b73dbebe22)
 Slashing. A medium weight sword commonly used by guards and bandits alike. Unremarkable in construction but readily available even in the smallest villages. Great for hunting
 * **6.3 - Hammer:**
+![hammer](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/4a3edee1-9ce8-42f8-9636-4bab53b74936)
 Blunt. A hefty hammer often used for construction. Requires two hands to meaningfully handle. Strikes with this are slow yet crushing.
 * **6.4 - Bow:**
+![bow](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/2069cf5c-85ac-48a5-a1cc-c766e43a92f3)
 Piercing. A sturdy bow used for hunting game. A touch more difficult to use than standard melee weapons, a skilled ranger or huntsman can make this into a precise, deadly tool.
 * **6.5 - Staff:**
+![staff](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/809b448a-c138-4e23-9206-3664610bfb90)
 Magic. A basic staff, often a mage’s first. Natural materials and a surprising amount of care in its construction have made this staff reliable for channeling magic. 
 * **6.6 - Spear:**
+![spear](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/b83ccdc7-e91b-4d48-ad86-03d0cccf4a41)
 Piercing. A long spear favored by cavalry and foot soldiers alike for keeping the enemy at a distance. Despite its length, the shaft is sturdy enough for military use.
 * **6.7 - Fists:**
+![unarmed](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/95493ec9-b73d-454b-bbe3-11d81d21f71b)
 Blunt. Your own two hands. The most direct way of showing one’s strength. What it lacks in range it makes up for in speed and pushing power. Plus, you will hopefully always have them
 
 ### Aspirational
 * **6.8 - Greatsword:**
+![greatsword](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/c096a78b-1c9b-468e-ae3e-a741f77d478e)
 Slashing. A large, heavy sword requiring two hands to wield. A trade off in strength and speed compared to a normal sword, this sword is often favored by heavy soldiers for its power and braggards for its weight.
 * **6.9 - Dagger:**
+![dagger](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/0e2c2783-e16c-4364-b2dc-2e2cfaed2575)
 Slashing. A small hunting dagger that often never leaves the side of any adventurer worth their salt. Lacking in reach and cutting depth, this dagger can move like lightning in a skilled hand.
 * **6.10 - Halberd:**
+![halberd](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/43f377bf-e8ad-42f9-97a9-3b9653202be6)
 Slashing. Another favorite by cavalry, this two handed weapon is known for its cleaving blows against more heavily armored opponents.
 * **6.11 - Battleaxe:**
+![battleaxe](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/53a169a2-2d0d-420a-82f5-2031c49125cc)
 Slashing. A two handed heavy axe with two heads. The weapon of a more brutal fighter, its heavy heads allow for deep, powerful, if slow slashes.
 * **6.12 - Shield:**
+![shield](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/9a459c34-4306-4923-b38a-c7f696ff0cfd)
 Blunt. A defensive tool first and foremost, this takes one hand in order to bolster the user’s defenses. However, a firm bash with a shield has been known to stun enemies and throw them off balance.
 
 ## 7. Armor
 The player will be able to equip different sets of armor to their party's characters, which will protect them during battle in different ways.
 ### Required
 * **7.1 - Light Armor:**
+![spr_icon_lightArmor](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/abf4d2be-9598-49c4-84f7-d28c869793d0)
 Light and practical armor favored by regular guards and common foot soldiers. Provides modest additional defense at a low weight burden.
 * **7.2 - Heavy Armor:**
+![spr_icon_heavyArmor](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/96ae9a60-8f7f-4004-bf1b-0e615aa4a429)
 Hefty plate armor favored by stronger soldiers and knights. Its much higher weight is only matched by its much higher defense.
 
 ### Desired
@@ -245,26 +270,35 @@ The player will be able to use different consumables during battle to restore he
 
 ### Required
 * **8.1 - Healing Potion:**
+![spr_healthPotion](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/f88ae3b8-1a6a-4ba0-bc49-cf79be8c2208)
 A small red potion that heals a decent amount of HP. Tastes like rotten fruit.
 
 ## Desired
 * **8.2 - Mana Potion:**
+![spr_manaPotion](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/59ccffad-6e35-4d7f-bbe7-92e37e7eec8f)
 A small blue potion that restores a decent amount of Mana. Tastes acrid.
 * **8.3 - Antidote:**
+![spr_antidote](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/29d4e4a1-95a2-4020-884f-9f8bd9adc7e9)
 A small green vial that heals poisoning. Tastes like sewer water.
 * **8.4 - Ointment:**
+![spr_ointment](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/e25b0b47-858f-41ed-913c-6a8217dda748)
 A small vial of beige ointment that heals burns. Leaves the skin feeling greasy for a while.
 * **8.5 - Hot Tea:**
+![spr_hotTea](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/99cb3712-9213-4758-a2a4-100e4254b5e6)
 A warm cup of tea that unfreezes. Subtle yet pleasant in taste.
 
 ### Aspirational
 * **8.6 - Bandage:**
+![spr_bandage](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/77be204c-7b4b-4e0c-8314-49b33c8b82d8)
 A roll of medicinal bandages. Can be used to stop bleeding.
 * **8.7 - Prayer Slip:**
+![spr_prayerSlip](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/4928fdb3-5746-4b23-b5ba-b068461f6fb4)
 A small slip with holy prayers written on it used to heal curses.
 * **8.8 - Consumable arrows:**
+![arrow](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/57b2b872-6abb-4402-9194-7d808c466099)
 A limited quantity of arrows used in place of a bow’s standard arrow. Can have various effects such as poisoning a target, exploding for fire damage, or simply dealing greater damage.
 * **8.9 - Alcohol:**
+![spr_beer](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/5e851491-0d76-493c-be9e-0730d8e12828)
 A bracing alcohol that leaves its drinker feeling warm inside, negating the effects of freezing. Can also cause an additional random effect.
 
 # COMBAT
@@ -274,7 +308,7 @@ The player will be able to pit their party against hostile NPCs in combat, using
 The player will be able to cast prayers on characters of either party, which cause negative or positive status effects based on the prayer chosen.
 
 ### Required
-* **9.1 - Heal**
+* **9.1 - Heal:**
 ![Heart](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/9fae7a12-b65b-425c-835f-e91c73ad16d8)
 A basic healing prayer. Used to target an ally or yourself to regain a set amount of health.
 
@@ -342,22 +376,30 @@ Blunt. Pick up a rock and throw it at your enemy. Deals blunt damage.
 The player will be able to cause damage in a variety of ways, which are governed by the type of weapon or spell used.
 ### Required
 * **11.1 - Magic:**
+![staff](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/96f0c491-c515-4995-8f92-e4030c616672)
 Magical damage associated with staves and other magical objects.
 * **11.2 - Slash:**
+![sword](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/3c07c634-09ae-4090-a0fc-865896a510e7)
 A physical damage type associated with cutting weapons.
 * **11.3 - Pierce:**
+![bow](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/8f1ae7d0-4bd3-4b3b-99be-6f9c15a842f0)
 A physical damage type associated with projectiles and stabbing weapons.
 * **11.4 - Blunt:**
+![hammer](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/b36ab9ba-9616-49d6-ad91-629c6ca30335)
 A physical damage type associated with blunt and heavy damage types.
 
 ### Desired
 * **11.5 - Fire:**
+![spr_burn](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/0724e4f7-2758-45c5-90aa-117c80d8323e)
 An elemental damage type associated with fire and explosions.
 * **11.6 - Ice:**
+![spr_frozen](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/b7424174-b7f0-49d3-a527-ff262684254d)
 An elemental damage type associated with cold and ice.
 * **11.7 - Lightning:**
+![spr_stun](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/e85e500a-4ef9-4053-89f3-dca06172c3ea)
 An elemental damage type associated with electricity.
 * **11.8 - Poison:**
+![spr_poison](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/1a30a6e4-dce9-4f58-bb94-e3b328c099a7)
 An elemental damage type associated with poison and rot. Effective against the living.
 
 
@@ -366,16 +408,22 @@ The player will be able to cause or receive different status effects, which can 
 
 ### Required
 * **12.1 Burn:**
+![spr_burn](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/0d9af43d-9e3a-4052-abaa-a0f111919d53)
 The status effect of burn. Caused by fire aligned weapons, the fireball spell or the burn prayer. Targets with this effect will take damage after each turn.
 
 ### Desired
 * **12.2 - Frozen:**
-The frozen status effect. Caused by ice aligned weapons, the ice spike spell or the freeze prayer. Targets with this effect will be unable to act for multiple turns.
+![spr_frozen](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/07e9589a-550b-4837-8647-cc90012ea3d7)
+The frozen status 
+effect. Caused by ice aligned weapons, the ice spike spell or the freeze prayer. Targets with this effect will be unable to act for multiple turns.
 * **12.3 - Stun:**
+![spr_stun](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/ee8629ec-2aa6-45df-b13e-ad2de8243a51)
 The stun status effect. Caused by lightning aligned weapons or the zap spell. Targets with this effect will miss their next action.
 * **12.4 - Poison:**
+![spr_poison](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/6c7c32da-b0c3-45a2-850b-a5941155e4df)
 The poison status effect. Caused by poison aligned weapons or the poison fog prayer. Targets with this effect will take increasing damage after every turn.
 
 ### Aspirational
 * **12.5 - Bleed:**
+![spr_bleed](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/10efb949-72f5-4d50-8118-926abf310d09)
 A bleed status effect. Caused by deep wounds that bleed profusely. Targets with this effect will take damage after each turn.
