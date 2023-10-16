@@ -42,23 +42,44 @@ The player will be able to interact with a variety of non-hostile NPCs for the p
 * **3.1 - Companion:**
 Any number of companions for the player character to add members to his party. Companions have many of the same attributes as the player character such as stat points, armor and weapon equips, spells and prayers, and a limited battle inventory. Companions will have a variety of designs and range in character and plot relevance.
 
+![companion](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/d17ea408-f869-4cbc-bf35-d4e2a5d94751)
+
 ### Desired
 * **3.2 - Parent:**
 The player character’s parents. Humble farmers by trade living in a small village. Likely slaughtered in the destruction of the player character’s village, setting the player on a quest for revenge.
+
+![parent](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/e742011b-75c2-4bff-b136-c87b0f4ca256)
+
 * **3.3 - Merchant:**
 Any number of merchants that can be encountered in the world. Each is slightly different in terms of design and character but all fulfill the same purpose of selling the character the goods they advertise.
+
+![merchant](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/f11e864c-8586-47cf-90cd-ffebd010f945)
+
 * **3.4 - Town Guard:**
 Guardians found in larger towns. Knightly in appearance but ranging in motivations and allegiance be it to justice or to the demons spreading through the world.
+
+![town_guard](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/3c53bd40-f0cb-4717-acfa-b029016102b6)
+
 * **3.5 - Innkeeper:**
 Any number of innkeepers encountered in the world. Provide a place to rest for the player character and party for a fee, restoring HP and Mana for all.
+
+![innkeep](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/935e29e2-204d-49e8-8f21-262b70f1f95b)
+
 * **3.6 - Priest:**
 Any number of priests located in churches or roaming in the world. Restore the party’s prayer uses for a small tithe.
+
+![priest](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/f5f6f7a1-4f3d-4404-b483-0436f88d824d)
+
 * **3.7 - Villager:**
 Basic NPCs found living in villages and towns. Offer little besides world building and hints.
+
+![peasant](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/819e5f41-ce6e-4921-b46d-d645b3a81f8d)
 
 ### Aspirational
 * **3.8 - Big Bad:**
 A demon leader who commands a legion of demons and has control over a territory. Will act as a “boss” enemy for the player to fight at the end of a story arc.
+
+![big_bad](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/432a5a01-ecbd-4d3a-beff-ebd776a61b8a)
 
 ## 4. Enemy NPCs
 The player will be able to engage a variety of hostile NPCs in battle.
@@ -66,32 +87,66 @@ The player will be able to engage a variety of hostile NPCs in battle.
 ### Required
 * **4.1 - Living Onion:**
 One of the first enemies the player will fight. A tutorial enemy in the form of a living evil onion. Incapable of many attacks but serves as a way to introduce status effects, damage types, and resistances to the player.
+
+![living_onion](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/7c09d344-1432-4e00-b077-a8a205cfef7f)
+
 * **4.2 - Scarecrow:**
 Another of the first enemies the player will fight. A tutorial enemy in the form of an inanimate scarecrow. Incapable of attack but serves as a way to introduce the battle format to the player along with damage resistances.
+
+![scarecrow](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/ba35c93e-8ded-4582-a2b1-456ac192ba04)
 
 ### Desired
 * **4.3 - Slime:**
 Blob-like beings that while seem harmless are proven to be quite deadly as made evident by the human bones shown inside of it. Many roam the world in hopes to swarm their next prey.
+
+![slime](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/abe3c4d5-cc2f-4922-aaf1-b3180c351578)
+
 * **4.4 - Wolf:**
 Furry four legged animal commonly found in forest. They attack in packs and their sharp teeth and claws make them formidable foes.
+
+![wolf](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/032546d6-cf69-48f9-b4d5-a1ef30be5a46)
+
 * **4.5 - Skeleton:**
 This servant of the undead used to be human but is now nothing but bones and full of fury.
+
+![skeleton](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/c603fd3f-77e9-41e9-ba6c-62bf9c0fd6ea)
+
 * **4.6 - Bandit:**
 Individuals who prey on merchants and other travelers. They lurk in the forest outside of towns where they can quickly attack and escape. Capable of using a mix of range and melee weapons.
+
+![bandit](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/37209a28-1e76-47c1-a502-57ffce0b4ad3)
+
 * **4.7 - Devil:**
 A sinister humanoid enemy. Known for their strength these enemies are average in speed but will need a lot of hits to defeat. These are the villains' main forces.
+
+![devil](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/f5d47e89-9c7f-4471-8fbe-e26a0faf908c)
+
 * **4.8 - Imp:**
 Lesser minions that while small in size still shouldn’t be underestimated. They are speedy creatures whose strength is nothing to laugh at. If left alone they will continuously attack until there is nothing left.
+
+![imp](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/aeab4811-c8ca-4b6f-bee3-9b3aafbeb6de)
 
 ### Aspirational
 * **4.9 - Boar:**
 A large wild pig often found foraging for food in forests and fields. Their speed and sharp tusks can cause many problems for an unprepared traveler.
+
+![boar](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/4844d7a0-e6ba-4a70-a42a-faaee91483b1)
+
 * **4.10 - Soldier:**
 An armored spearman employed in the military. Those that didn’t desert when the demons took over now serve them faithfully. Their tough armor and large numbers make them feared by all who oppose the demons.
+
+![soldier](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/e92507dd-ce74-493a-87c0-abbc0adc2b8c)
+
 * **4.11 - Big Bad:**
 A demon leader who commands a legion of demons and has control over a territory. Will act as a “boss” enemy for the player to fight at the end of a story arc.
+
+![big_bad](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/e33a166d-9022-4927-88e0-eb330ff6130a)
+
 * **4.12 - Cultist:**
 A human who reveres the demons as gods and has joined their fight against the resistance. While less powerful than most demons, their magical attacks are nothing to scoff at.
+
+![cultist](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/94ec4261-d006-4125-92ad-57bb5b64b523)
+
 
 # CHARACTER CUSTOMIZATION / PARTY MANAGEMENT
 Players will be able to manage a party of up to four characters (including the player character), as well as the party's shared inventory, by adjusting characters' stats upon level-ups and allotting different equipment to each character.
