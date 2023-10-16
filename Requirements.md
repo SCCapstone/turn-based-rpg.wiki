@@ -18,10 +18,19 @@ Described in further depth in the Levels section. Overworld levels are areas whe
 
 * **1.4 - Start Screen:**
 The first screen a player sees upon entering the game. Shows the main logo and basic options such as New Game, Load Game, Options, and Exit.
+
+![start](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/08659edf-314f-4318-aa25-4b859e66a696)
+
 * **1.5 - Pause Screen:**
 A simple screen that pauses everything wherever it may be, stopping any and all action so the player can step away.
+
+![pause](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/bfb51945-238d-47b3-a397-9a642676f142)
+
 * **1.6 - Stats Screen:**
 A menu screen where the player can see the stats of the player character and party members. Stats can be leveled up on this screen using stat points granted by gaining XP in the world. Attributes for each character are also shown such as the player’s real HP, mana, defense, and attack power. The player can spec points into stats and see how their current attributes will change with each point before committing to the allotment.
+
+![stats](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/c1623e56-6b73-4434-860e-ec5f3d5d316d)
+
 * **1.7 - Inventory Screen:**
 ![inventory_draft](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/0e9c8758-76e6-431d-b94c-0c17eb442373)
 A screen where the party’s collective inventory can be viewed. Items can be shown in one large collection or broken down into categories such as potions, weapons, and consumables for easier viewing.
