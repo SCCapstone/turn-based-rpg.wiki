@@ -13,6 +13,9 @@ The standard battle screen. Enemies, player units, and backgrounds can change bu
 ![battle_draft](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/a20a8587-c284-4434-98eb-c2f95f83e617)
 * **1.3 - Overworld levels:**
 Described in further depth in the Levels section. Overworld levels are areas where the player character explores a node and isn’t involved in battle. Upon navigating to an available node on the map, the player will “enter” it. This is the overworld. The player is able to walk in the four cardinal directions, interact with objects and NPC’s, enter buildings, and engage an enemy which sends them to the battle screen. When a scene transitions but doesn’t go back to the map, this is a part of the same overworld level (i.e. entering an inn in a town.)
+
+![town](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/1e1b2121-2126-4f3f-b11c-f1ceaa7018d4)
+
 * **1.4 - Start Screen:**
 The first screen a player sees upon entering the game. Shows the main logo and basic options such as New Game, Load Game, Options, and Exit.
 * **1.5 - Pause Screen:**
