@@ -37,6 +37,11 @@ Our game will be released as a binary .exe file, as GameMaker allows for compili
 
 ## Models
 (embed object/attribute models and descriptions for PoC here)
+### Town
+![town](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/712e4363-c900-4686-a58d-9782ce1306ce)
 
 ## Views
 (embed design images and explanations here)
+### Town
+![townView](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/6f2a519a-16fc-4584-9410-1738d2f3a3e3)
+
