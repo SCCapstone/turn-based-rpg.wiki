@@ -4,9 +4,7 @@ GameMaker Studio 2 is an all-in-one package, which means it contains all necessa
 ## Division of Demo Work
 ### Lyn:
 * Screen - World Map [issue](https://github.com/SCCapstone/turn-based-rpg/issues/16)
-* Screen - Battle Interface [issue](https://github.com/SCCapstone/turn-based-rpg/issues/17)
 * Screen - Overworld Interface [issue](https://github.com/SCCapstone/turn-based-rpg/issues/18)
-* Screen - Start Screen [issue](https://github.com/SCCapstone/turn-based-rpg/issues/19)
 * Game Level - Starting Town [issue](https://github.com/SCCapstone/turn-based-rpg/issues/20)
 ### Chris:
 * Game level - Forest [issue](https://github.com/SCCapstone/turn-based-rpg/issues/22)
@@ -30,6 +28,9 @@ GameMaker Studio 2 is an all-in-one package, which means it contains all necessa
 * Damage Type - Slash [issue](https://github.com/SCCapstone/turn-based-rpg/issues/36)
 * Damage Type - Pierce [issue](https://github.com/SCCapstone/turn-based-rpg/issues/37) 
 * Damage Type - Blunt [issue](https://github.com/SCCapstone/turn-based-rpg/issues/38)
+* Screen - Start Screen [issue](https://github.com/SCCapstone/turn-based-rpg/issues/19)
+* Screen - Battle Interface [issue](https://github.com/SCCapstone/turn-based-rpg/issues/17)
+
 
 ## Release
 Our game will be released as a binary .exe file, as GameMaker allows for compiling projects directly into executable files. Testers will be linked to a separate GitHub repository containing this executable, which they can then use to download and run the game.
