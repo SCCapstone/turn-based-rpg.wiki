@@ -41,7 +41,7 @@ As can be seen in the model, the Town object will have multiple other objects wi
 
 ### World Map
 ![mapModel](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/5d168ef2-d7fd-4a0b-93dc-8f04ee7148ce)
-
+The main part of the World Map are the multiple types of Nodes - the Node, the TownNode, and the OverworldNode. The Node is meant to be the most basic place that the player can visit. When the Node is interacted with, the player will be brought into a level, these can be a field or a forest, and act as the paths between more important and complex areas. The TownNode will bring the player into a Town level when interacted with. An OverworldNode will bring the player into an OverworldLevel when interacted with (these will not be included in the Proof of Concept), these can be dungeons, evil castles, caves, etc. Finally, the Player object is an icon that represents the player on the map. The Player will move around with input from the user, traveling along the lines on the map from node to node.
 
 ## Views
 ### Town
