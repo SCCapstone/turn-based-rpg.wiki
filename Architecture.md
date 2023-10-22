@@ -6,29 +6,34 @@ GameMaker Studio 2 is an all-in-one package, which means it contains all necessa
 * Screen - World Map [issue](https://github.com/SCCapstone/turn-based-rpg/issues/16)
 * Game Level - Towns [issue](https://github.com/SCCapstone/turn-based-rpg/issues/20)
 ### Chris:
-* Game level - Forest [issue](https://github.com/SCCapstone/turn-based-rpg/issues/22)
-* Game level - Field [issue](https://github.com/SCCapstone/turn-based-rpg/issues/21) 
-* NPC - Living Onion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/24) 
-* NPC - Scarecrow [issue](https://github.com/SCCapstone/turn-based-rpg/issues/25)
-* NPC - Villager [issue](https://github.com/SCCapstone/turn-based-rpg/issues/23)
-### Zandair: 
+* Screen - Battle Interface [issue](https://github.com/SCCapstone/turn-based-rpg/issues/17)
 * Stat - Health [issue](https://github.com/SCCapstone/turn-based-rpg/issues/30)
-* Weapon - Scythe [issue](https://github.com/SCCapstone/turn-based-rpg/issues/27)
-* Weapon - Sword [issue](https://github.com/SCCapstone/turn-based-rpg/issues/28)
-* Enemy NPC - Bandit [issue](https://github.com/SCCapstone/turn-based-rpg/issues/26)
-* Consumable - Health Potion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/29)
-### Hollis:
 * Stat - Agility [issue](https://github.com/SCCapstone/turn-based-rpg/issues/31)
 * Stat - Strength [issue](https://github.com/SCCapstone/turn-based-rpg/issues/32)
 * Stat - Endurance [issue](https://github.com/SCCapstone/turn-based-rpg/issues/33)
 * Stat - Carrying Capacity [issue](https://github.com/SCCapstone/turn-based-rpg/issues/34)
 * Stat - Speed [issue](https://github.com/SCCapstone/turn-based-rpg/issues/35)
+
+### Zandair: 
+*
+### Hollis:
+*
 ### Meet:
+*
+### Everyone please choose from these...
+* Game level - Forest [issue](https://github.com/SCCapstone/turn-based-rpg/issues/22)
+* Game level - Field [issue](https://github.com/SCCapstone/turn-based-rpg/issues/21) 
+* NPC - Living Onion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/24) 
+* NPC - Scarecrow [issue](https://github.com/SCCapstone/turn-based-rpg/issues/25)
+* NPC - Villager [issue](https://github.com/SCCapstone/turn-based-rpg/issues/23)
+* Weapon - Scythe [issue](https://github.com/SCCapstone/turn-based-rpg/issues/27)
+* Weapon - Sword [issue](https://github.com/SCCapstone/turn-based-rpg/issues/28)
+* Consumable - Health Potion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/29)
+* Enemy NPC - Bandit [issue](https://github.com/SCCapstone/turn-based-rpg/issues/26)
 * Damage Type - Slash [issue](https://github.com/SCCapstone/turn-based-rpg/issues/36)
 * Damage Type - Pierce [issue](https://github.com/SCCapstone/turn-based-rpg/issues/37) 
 * Damage Type - Blunt [issue](https://github.com/SCCapstone/turn-based-rpg/issues/38)
 * Screen - Start Screen [issue](https://github.com/SCCapstone/turn-based-rpg/issues/19)
-* Screen - Battle Interface [issue](https://github.com/SCCapstone/turn-based-rpg/issues/17)
 
 
 ## Release
