@@ -23,17 +23,17 @@ GameMaker Studio 2 is an all-in-one package, which means it contains all necessa
 * Weapon - Sword [issue](https://github.com/SCCapstone/turn-based-rpg/issues/28)
 
 ### Hollis:
-*
+* Game level - Forest [issue](https://github.com/SCCapstone/turn-based-rpg/issues/22)
+* Game level - Field [issue](https://github.com/SCCapstone/turn-based-rpg/issues/21)
+* Screen - Start Screen [issue](https://github.com/SCCapstone/turn-based-rpg/issues/19)
+* Consumable - Health Potion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/29)
 ### Meet:
 *
 ### Everyone please choose from these...
-* Game level - Forest [issue](https://github.com/SCCapstone/turn-based-rpg/issues/22)
-* Game level - Field [issue](https://github.com/SCCapstone/turn-based-rpg/issues/21) 
-* Consumable - Health Potion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/29)
+ 
 * Damage Type - Slash [issue](https://github.com/SCCapstone/turn-based-rpg/issues/36)
 * Damage Type - Pierce [issue](https://github.com/SCCapstone/turn-based-rpg/issues/37) 
 * Damage Type - Blunt [issue](https://github.com/SCCapstone/turn-based-rpg/issues/38)
-* Screen - Start Screen [issue](https://github.com/SCCapstone/turn-based-rpg/issues/19)
 
 
 ## Release
