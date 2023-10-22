@@ -52,6 +52,10 @@ The main part of the World Map are the multiple types of Nodes - the Node, the T
 ![BattleScreen](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/3a92784f-3409-4c6a-bcd6-a9fdfe9999b9)
 The battle screen will largely consist of character objects and menu objects. Each character will have a plethora of stats that carry on from other parts of the game (i.e., instanced levels), but notably in the battle screen each will be assigned a number in the turn order according to their speed stats. The status menu will display HP and MP levels for each character in the player party. The move menu will hold buttons for the player to choose the moves of the selected player party character, which will display the available moves for said character when clicked on. The amount of quick slots will vary from character to character, and the items each character carries in them will be shown when that character is selected.
 
+### Start Screen
+![StartScreen](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/70aa0c65-f322-47a2-8acd-3dff74e65c4d)
+The Start Screen will be simple and  will consist of multiple things for the player to interact with. New game will create a new instance of the game, Continue will return the player the the most recent instance of the game they last played, Load will let the player choose which instance the game will continue from based on the players save data, lastly Exit will exit the game.
+
 ## Views
 ### Town
 ![townView](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/6f2a519a-16fc-4584-9410-1738d2f3a3e3)
