@@ -15,7 +15,13 @@ GameMaker Studio 2 is an all-in-one package, which means it contains all necessa
 * Stat - Speed [issue](https://github.com/SCCapstone/turn-based-rpg/issues/35)
 
 ### Zandair: 
-*
+* NPC - Living Onion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/24) 
+* NPC - Scarecrow [issue](https://github.com/SCCapstone/turn-based-rpg/issues/25)
+* NPC - Villager [issue](https://github.com/SCCapstone/turn-based-rpg/issues/23)
+* Enemy NPC - Bandit [issue](https://github.com/SCCapstone/turn-based-rpg/issues/26)
+* Weapon - Scythe [issue](https://github.com/SCCapstone/turn-based-rpg/issues/27)
+* Weapon - Sword [issue](https://github.com/SCCapstone/turn-based-rpg/issues/28)
+
 ### Hollis:
 *
 ### Meet:
@@ -23,13 +29,7 @@ GameMaker Studio 2 is an all-in-one package, which means it contains all necessa
 ### Everyone please choose from these...
 * Game level - Forest [issue](https://github.com/SCCapstone/turn-based-rpg/issues/22)
 * Game level - Field [issue](https://github.com/SCCapstone/turn-based-rpg/issues/21) 
-* NPC - Living Onion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/24) 
-* NPC - Scarecrow [issue](https://github.com/SCCapstone/turn-based-rpg/issues/25)
-* NPC - Villager [issue](https://github.com/SCCapstone/turn-based-rpg/issues/23)
-* Weapon - Scythe [issue](https://github.com/SCCapstone/turn-based-rpg/issues/27)
-* Weapon - Sword [issue](https://github.com/SCCapstone/turn-based-rpg/issues/28)
 * Consumable - Health Potion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/29)
-* Enemy NPC - Bandit [issue](https://github.com/SCCapstone/turn-based-rpg/issues/26)
 * Damage Type - Slash [issue](https://github.com/SCCapstone/turn-based-rpg/issues/36)
 * Damage Type - Pierce [issue](https://github.com/SCCapstone/turn-based-rpg/issues/37) 
 * Damage Type - Blunt [issue](https://github.com/SCCapstone/turn-based-rpg/issues/38)
