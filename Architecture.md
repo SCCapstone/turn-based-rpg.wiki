@@ -4,8 +4,7 @@ GameMaker Studio 2 is an all-in-one package, which means it contains all necessa
 ## Division of Demo Work
 ### Lyn:
 * Screen - World Map [issue](https://github.com/SCCapstone/turn-based-rpg/issues/16)
-* Screen - Overworld Interface [issue](https://github.com/SCCapstone/turn-based-rpg/issues/18)
-* Game Level - Starting Town [issue](https://github.com/SCCapstone/turn-based-rpg/issues/20)
+* Game Level - Towns [issue](https://github.com/SCCapstone/turn-based-rpg/issues/20)
 ### Chris:
 * Game level - Forest [issue](https://github.com/SCCapstone/turn-based-rpg/issues/22)
 * Game level - Field [issue](https://github.com/SCCapstone/turn-based-rpg/issues/21) 
