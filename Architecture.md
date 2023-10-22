@@ -1,6 +1,9 @@
 ## Frameworks and Libraries
 GameMaker Studio 2 is an all-in-one package, which means it contains all necessary libraries to facilitate the creation of our game. GML is the sole programming language used for scripting in GameMaker, and it does not support other languages. Therefore, there will be no need for additional libraries, languages, or APIs to deliver our project.
 
+## Release
+GameMaker Studio 2 allows for easy creation of an executable inside of a .zip archive.
+
 ## Division of Demo Work
 ### Lyn:
 * Screen - World Map [issue](https://github.com/SCCapstone/turn-based-rpg/issues/16)
@@ -51,4 +54,3 @@ A basic example of a town with a wandering villager, a potion merchant stall, a 
 ### World Map
 ![mapLabeled](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/18e098fe-d3ff-4064-a2bc-d55c1789ae4d)
 A basic representation of the World Map of the game. The player moves from node to node and will enter the level at that node when interacted with. Designs of all nodes, shape of continent, number of nodes, player icon, color, etc. are all subject to change as development progresses.
-
