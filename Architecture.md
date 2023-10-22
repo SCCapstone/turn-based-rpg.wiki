@@ -1,9 +1,6 @@
 ## Frameworks and Libraries
 GameMaker Studio 2 is an all-in-one package, which means it contains all necessary libraries to facilitate the creation of our game. GML is the sole programming language used for scripting in GameMaker, and it does not support other languages. Therefore, there will be no need for additional libraries, languages, or APIs to deliver our project.
 
-## Release
-GameMaker Studio 2 allows for easy creation of an executable inside of a .zip archive.
-
 ## Division of Demo Work
 ### Lyn:
 * Screen - World Map [issue](https://github.com/SCCapstone/turn-based-rpg/issues/16)
