@@ -48,6 +48,10 @@ As can be seen in the model, the Town object will have multiple other objects wi
 ![mapModel](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/5d168ef2-d7fd-4a0b-93dc-8f04ee7148ce)
 The main part of the World Map are the multiple types of Nodes - the Node, the TownNode, and the OverworldNode. The Node is meant to be the most basic place that the player can visit. When the Node is interacted with, the player will be brought into a level, these can be a field or a forest, and act as the paths between more important and complex areas. The TownNode will bring the player into a Town level when interacted with. An OverworldNode will bring the player into an OverworldLevel when interacted with (these will not be included in the Proof of Concept), these can be dungeons, evil castles, caves, etc. Finally, the Player object is an icon that represents the player on the map. The Player will move around with input from the user, traveling along the lines on the map from node to node.
 
+### Battle Screen
+![BattleScreen](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/3a92784f-3409-4c6a-bcd6-a9fdfe9999b9)
+The battle screen will largely consist of character objects and menu objects. Each character will have a plethora of stats that carry on from other parts of the game (i.e., instanced levels), but notably in the battle screen each will be assigned a number in the turn order according to their speed stats. The status menu will display HP and MP levels for each character in the player party. The move menu will hold buttons for the player to choose the moves of the selected player party character, which will display the available moves for said character when clicked on. The amount of quick slots will vary from character to character, and the items each character carries in them will be shown when that character is selected.
+
 ## Views
 ### Town
 ![townView](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/6f2a519a-16fc-4584-9410-1738d2f3a3e3)
@@ -56,3 +60,7 @@ A basic example of a town with a wandering villager, a potion merchant stall, a 
 ### World Map
 ![mapLabeled](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/18e098fe-d3ff-4064-a2bc-d55c1789ae4d)
 A basic representation of the World Map of the game. The player moves from node to node and will enter the level at that node when interacted with. Designs of all nodes, shape of continent, number of nodes, player icon, color, etc. are all subject to change as development progresses.
+
+### Battle Screen
+![battle_draft_views](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/20b75089-283a-4db3-bc60-31aff0754c16)
+A typical battle instance, where players take on an enemy party consisting of a variable amount of hostile NPCs, choosing every move for each member of their party while the AI controls the enemy party. Turn order based on characters' speed stats determines the order in which characters on either party makes their moves. Upon defeating an enemy party, players can be rewarded with a variety of loot and gold.
