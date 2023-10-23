@@ -53,8 +53,8 @@ The main part of the World Map are the multiple types of Nodes - the Node, the T
 The battle screen will largely consist of character objects and menu objects. Each character will have a plethora of stats that carry on from other parts of the game (i.e., instanced levels), but notably in the battle screen each will be assigned a number in the turn order according to their speed stats. The status menu will display HP and MP levels for each character in the player party. The move menu will hold buttons for the player to choose the moves of the selected player party character, which will display the available moves for said character when clicked on. The amount of quick slots will vary from character to character, and the items each character carries in them will be shown when that character is selected.
 
 ### Start Screen
-![StartScreen](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/70aa0c65-f322-47a2-8acd-3dff74e65c4d)
-The Start Screen will be simple and  will consist of multiple things for the player to interact with. New game will create a new instance of the game, Continue will return the player the the most recent instance of the game they last played, Load will let the player choose which instance the game will continue from based on the players save data, lastly Exit will exit the game.
+![StartScreen (1)](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/541ccbd7-59bb-46db-a0e3-ecd8cafeb6a9)
+The Start Screen will be simple and  will consist of multiple object for the player to interact with. New game will create a new instance of the game, Continue will return the player the the most recent instance of the game they last played, Load will let the player choose which instance the game will continue from based on the players save data, lastly Exit will exit the game.
 
 ## Views
 ### Town
@@ -68,3 +68,7 @@ A basic representation of the World Map of the game. The player moves from node 
 ### Battle Screen
 ![battle_draft_views](https://github.com/SCCapstone/turn-based-rpg/assets/70251827/20b75089-283a-4db3-bc60-31aff0754c16)
 A typical battle instance, where players take on an enemy party consisting of a variable amount of hostile NPCs, choosing every move for each member of their party while the AI controls the enemy party. Turn order based on characters' speed stats determines the order in which characters on either party makes their moves. Upon defeating an enemy party, players can be rewarded with a variety of loot and gold.
+
+### Start Screen
+![Start_screen](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/fa6d7af8-90c5-4ace-8587-66ac20a3dcf6)
+An example of the start screen while not the final draft of the actual start screen captures the essence of what the start screen needs to have . Here the player chooses if they want to start a new save, continue from the most recent save, load a different save, or to exit the game entirely. 
