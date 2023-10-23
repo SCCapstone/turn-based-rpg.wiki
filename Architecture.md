@@ -90,6 +90,17 @@ Villagers will have a selection of dialogue options for the player to select fro
 ![HpPotion](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/8f2f891d-ab5e-4535-9087-96996838be40)
 This is one of the potions that will be available to the player and their party members. the potions will be hidden away until the player decides to select them. The number of potions available will be indicated by a number that will increase when a player gets more or decrease every time a potion gets used.
 
+### Pierce
+<img width="376" alt="Screenshot 2023-10-22 at 11 11 23 PM" src="https://github.com/SCCapstone/turn-based-rpg/assets/70076472/91d749e9-372d-408d-b093-974947a12526">
+This is one of the damage types that we are going to have in our game. You can use a spear as your weapon to cause damage to an enemy. The health will deteriorate and the enemy may start to bleed.
+
+### Blunt
+<img width="333" alt="Screenshot 2023-10-22 at 11 10 15 PM" src="https://github.com/SCCapstone/turn-based-rpg/assets/70076472/053482d2-0bde-43d1-9475-ec2a980ae234">
+The "blunt" damage type could be caused by the "hammer" weapon. This weapon will cause damage to the enemy's health. The only way you can heal that damage is by having consumables.
+
+### Slash
+<img width="333" alt="Screenshot 2023-10-22 at 11 10 15 PM" src="https://github.com/SCCapstone/turn-based-rpg/assets/70076472/ea929143-5a47-46dd-bfff-271075ca2025">
+Now this damage could be caused by a few weapons we are going to add to our game. Sword, Dagger, axe, and a whip. All these weapons I mentioned will be able to cause this damage type causing the enemy to get fatally wounded or even die. 
 
 ## Views
 ### Town
