@@ -86,6 +86,10 @@ The sword has a damage type that determines what type of damage it does, a level
 ![Villager-Model](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/34440fa0-e23a-458f-a853-7786490d0e62)
 Villagers will have a selection of dialogue options for the player to select from when talking to the villager. Some can have multiple while some may only have one that is selected as soon as the player chooses to talk to the villager. Some villagers may have an object to give to the player while others may have an object to sell to the player. What makes them distinct from merchants is that the option to sell is not something every villager has.
 
+### HP Potion
+![HpPotion](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/8f2f891d-ab5e-4535-9087-96996838be40)
+This is one of the potions that will be available to the player and their party members. the potions will be hidden away until the player decides to select them. The number of potions available will be indicated by a number that will increase when a player gets more or decrease every time a potion gets used.
+
 
 ## Views
 ### Town
@@ -127,4 +131,12 @@ A basic sword, its a bit better than the scythe due to being purpose built for a
 ### Villager
 ![Villager-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/3cc02b4e-1ac5-4833-99de-3f59db630550)
 Villagers are plentiful in towns and villages alike. They often don't have much to say but can sometimes be a source of interesting information or a helpful item or two. Some are more friendly than others.
+
+### Field
+![Field2](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/41dc5684-2f4a-4a3e-9bf7-51278e8ebbb0)
+An example field. In the fields there will be enemies for the player to battle as well as trees and grass to bring the area to life. Fields are randomly generated meaning that the location of trees and the number and location of enemies will be different from area to area.
+
+### Forest
+![Forest2](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/c091ba5f-e7da-4b82-a09f-1fcabc2f3e7f)
+An example forest. Just like fields there will be enemies for the player to battle as well as trees to bring the area to life. Forest unlike fields are filled with trees to make the area feel more wild compared to fields. Like forest are randomly generated meaning the meaning that the location and density of the trees and the number and location of enemies will be different from area to area.
 
