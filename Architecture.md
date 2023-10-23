@@ -28,13 +28,9 @@ GameMaker Studio 2 is an all-in-one package, which means it contains all necessa
 * Screen - Start Screen [issue](https://github.com/SCCapstone/turn-based-rpg/issues/19)
 * Consumable - Health Potion [issue](https://github.com/SCCapstone/turn-based-rpg/issues/29)
 ### Meet:
-*
-### Everyone please choose from these...
- 
 * Damage Type - Slash [issue](https://github.com/SCCapstone/turn-based-rpg/issues/36)
 * Damage Type - Pierce [issue](https://github.com/SCCapstone/turn-based-rpg/issues/37) 
 * Damage Type - Blunt [issue](https://github.com/SCCapstone/turn-based-rpg/issues/38)
-
 
 ## Release
 Our game will be released as a binary .exe file, as GameMaker allows for compiling projects directly into executable files. Testers will be linked to a separate GitHub repository containing this executable, which they can then use to download and run the game.
