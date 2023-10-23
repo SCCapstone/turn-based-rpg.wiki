@@ -52,6 +52,14 @@ The battle screen will largely consist of character objects and menu objects. Ea
 ![StartScreen (1)](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/541ccbd7-59bb-46db-a0e3-ecd8cafeb6a9)
 The Start Screen will be simple and  will consist of multiple object for the player to interact with. New game will create a new instance of the game, Continue will return the player the the most recent instance of the game they last played, Load will let the player choose which instance the game will continue from based on the players save data, lastly Exit will exit the game.
 
+### Field
+![Field](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/1c3470cb-c5b0-4be2-b453-a34bc45c8396)
+Fields will be filled with 3 main objects. Those objects are enemies, trees, and the player. By interacting with an enemy the player will start the battle sequence. Trees are just solid objects that will stop the player from moving when they run into them. Each instance of a field will have a random number of enemies and trees.
+
+### Forest
+![Forest](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/2a268960-95ee-42cb-bec5-569bd2ceafdf)
+Forest just like field are filled with 3 main objects. Those objects are enemies, trees, and the player. By interacting with an enemy the player will start the battle sequence. Trees are just solid objects that will stop the player from moving when they run into them. Each instance of a field will have a random number of enemies and trees. the biggest difference between forest and fields will be the number of trees in the forest.
+
 ## Views
 ### Town
 ![townView](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/6f2a519a-16fc-4584-9410-1738d2f3a3e3)
