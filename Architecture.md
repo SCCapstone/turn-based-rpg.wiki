@@ -60,6 +60,33 @@ Fields will be filled with 3 main objects. Those objects are enemies, trees, and
 ![Forest](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/2a268960-95ee-42cb-bec5-569bd2ceafdf)
 Forest just like field are filled with 3 main objects. Those objects are enemies, trees, and the player. By interacting with an enemy the player will start the battle sequence. Trees are just solid objects that will stop the player from moving when they run into them. Each instance of a field will have a random number of enemies and trees. the biggest difference between forest and fields will be the number of trees in the forest.
 
+### Scarecrow
+![Scarecrow-Model](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/0443e5b5-bcb5-40fb-9543-73614b8ef64d)
+The Scarecrow is the first enemy the player will encounter. It has very simple stats and resistances since its key purpose is to teach the flow of battle, not necessarily tactics. Its available moves are simple and deal no damage for this same purpose. Its drops will nonetheless prove helpful to the player in the early game, acting as a way to continue the tutorial.
+
+### Living Onion
+![LivingOnion-Model](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/3c6cc8c9-e8fb-405d-95d2-58d0a30fd1f8)
+The Living Onion is a tutorial enemy meant to give the player a second taste of battle while making it easy enough for it to be basically impossible to lose. The Living Onion has a reduced stat set and simplified resistances to account for how early it appears in the game and how restricted the player's move set is at the time while also allowing it to have unique stats for teaching purposes. It also has access to all three physical damage types to teach the player how they can differ by using them on the player. Its final attack is a poison type attack to teach the player about elemental damage types and status effects. Finally, it drops EXP and can drop multiple items to help continue the tutorial.
+
+### Bandit
+![Bandit-Model](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/f24b2b8d-2cd0-43da-ae76-67dafc6a906a)
+The bandit is a non-tutorial enemy encountered throughout the world. They can range in ability depending on when they are met. Their abilities are similar to a player controlled character with a diverse set of stats, a held weapon, held items, and a selection of skills, magic, prayers, and skills. These all operate similarly to the player character's own objects of the same type and dictate the bandit's abilities in battle. By changing these, multiple bandits of different difficulty can be created. The resistances of enemy NPC's are simplified compared to player characters to allow for greater diversity and to reflect the uniqueness of enemy NPC's. Finally, bandits will have a drop table where EXP and a potential selection of items can drop upon defeat.
+
+### Scythe
+![Scythe-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/8e7454e1-97b8-40d9-9ee7-66323024a87f)
+The scythe has a damage type that determines what type of damage it does, a level that shows how many times it has been upgraded up to a determined cap, and set amount of damage it can do without any modifiers which is determined by the weapon's level.
+
+
+### Sword
+![Sword-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/167a0f3a-55f3-4323-ac86-c26b4d2c450d)
+The sword has a damage type that determines what type of damage it does, a level that shows how many times it has been upgraded up to a determined cap, and set amount of damage it can do without any modifiers which is determined by the weapon's level.
+
+
+### Villager
+![Villager-Model](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/34440fa0-e23a-458f-a853-7786490d0e62)
+Villagers will have a selection of dialogue options for the player to select from when talking to the villager. Some can have multiple while some may only have one that is selected as soon as the player chooses to talk to the villager. Some villagers may have an object to give to the player while others may have an object to sell to the player. What makes them distinct from merchants is that the option to sell is not something every villager has.
+
+
 ## Views
 ### Town
 ![townView](https://github.com/SCCapstone/turn-based-rpg/assets/69981530/6f2a519a-16fc-4584-9410-1738d2f3a3e3)
@@ -76,3 +103,28 @@ A typical battle instance, where players take on an enemy party consisting of a 
 ### Start Screen
 ![Start_screen](https://github.com/SCCapstone/turn-based-rpg/assets/97468241/fa6d7af8-90c5-4ace-8587-66ac20a3dcf6)
 An example of the start screen while not the final draft of the actual start screen captures the essence of what the start screen needs to have . Here the player chooses if they want to start a new save, continue from the most recent save, load a different save, or to exit the game entirely. 
+
+### Scarecrow
+![Scarecrow-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/ee2f09df-430e-44a9-997d-b046f8525a1a)
+The first tutorial enemy the player will encounter, a scarecrow in a field by the player's house. It is not doing much, not even scaring crows. This causes the player to take some frustrations out on it, entering the first 'battle' of the game. Not much happens in this 'battle' besides a chance for the player to learn the mechanics of battle against a stationary, non-attacking target.
+
+### Living Onion
+![LivingOnion-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/c0683a8d-6795-448b-bee6-91f257b9b62a)
+The second tutorial enemy the player will encounter, an evil living onion hiding away in the field by the player's house. Its smile belies the great evil every onion bears in its heart. How did it come to life? This enemy can actually fight back and actually has a surprising range of attacks, though low stats. Likely a result of its lack of arms. It functions as a tutorial first and battle second meaning its range of attacks are meant to be a display as opposed to a real threat. Its drops will also be something usable for the player so they are rewarded for beating the tutorial.
+
+### Bandit
+![Bandit-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/7e2e9ce1-b86e-4c32-88a7-2376d531bd67)
+Since the downfall of the kingdom, bandits have become much more rampant. Bands of bandits are a common sight and losing ones valuables to them is not uncommon. They can range between minor threats to real challenges depending on when and where they are encountered. Their plentiful nature means they can become a bit predictable.
+
+### Scythe
+![Scythe-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/79049902-1cbc-496e-84ec-294266a24fe5)
+The starting weapon for the player, a simple scythe passed down by your father. It has seen better days but its wear is a testament to its sturdiness. It does relatively little damage compared to what can be found later but it acts as a fair means of defense and an introduction to slashing damage types.
+
+### Sword
+![Sword-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/d2f58f08-0c38-473f-8170-9f04da87d2b1)
+A basic sword, its a bit better than the scythe due to being purpose built for attack instead of farming. It is not much to write home about since it is another basic slashing type weapon but it can hold its own in the hands of a capable wielder.
+
+### Villager
+![Villager-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/3cc02b4e-1ac5-4833-99de-3f59db630550)
+Villagers are plentiful in towns and villages alike. They often don't have much to say but can sometimes be a source of interesting information or a helpful item or two. Some are more friendly than others.
+
