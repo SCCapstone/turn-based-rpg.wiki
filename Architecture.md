@@ -73,12 +73,12 @@ The Living Onion is a tutorial enemy meant to give the player a second taste of 
 The bandit is a non-tutorial enemy encountered throughout the world. They can range in ability depending on when they are met. Their abilities are similar to a player controlled character with a diverse set of stats, a held weapon, held items, and a selection of skills, magic, prayers, and skills. These all operate similarly to the player character's own objects of the same type and dictate the bandit's abilities in battle. By changing these, multiple bandits of different difficulty can be created. The resistances of enemy NPC's are simplified compared to player characters to allow for greater diversity and to reflect the uniqueness of enemy NPC's. Finally, bandits will have a drop table where EXP and a potential selection of items can drop upon defeat.
 
 ### Scythe
-![Scythe-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/8e7454e1-97b8-40d9-9ee7-66323024a87f)
+![Scythe-Model](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/62943f15-5ca3-45a1-84af-aa55a1254c93)
 The scythe has a damage type that determines what type of damage it does, a level that shows how many times it has been upgraded up to a determined cap, and set amount of damage it can do without any modifiers which is determined by the weapon's level.
 
 
 ### Sword
-![Sword-View](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/167a0f3a-55f3-4323-ac86-c26b4d2c450d)
+![Sword-Model](https://github.com/SCCapstone/turn-based-rpg/assets/70484753/c6d4aaa9-7ab9-42f0-b9a0-01b2d8d5ef2d)
 The sword has a damage type that determines what type of damage it does, a level that shows how many times it has been upgraded up to a determined cap, and set amount of damage it can do without any modifiers which is determined by the weapon's level.
 
 
