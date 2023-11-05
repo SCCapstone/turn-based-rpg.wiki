@@ -6,3 +6,6 @@ As the game takes place in a purely fictional setting, there will be no direct r
 
 ## Software Abuse
 Seeing as the game will be fully offline, there will be no opportunities for users to interact with other real-life players. Therefore, players will be unable to engage in harmful or abusive conduct towards others. Mod support is not a planned feature of the game, so there will be no potential for users to create or download harmful modifications or add-on content.
+
+## Age-restricted content
+Our game will have depictions of violence. This is in line with what is expected with fantasy action media. However, as such, we will ensure the proper precautions and ratings go along with our game, using the ESRB scale as a model for what our game rating will be and what content players and parents can expect to see.
